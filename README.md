@@ -34,8 +34,9 @@ Architecture diagram available in `/architecture` folder.
 ## 📸 Screenshots
 Screenshots available in `/screenshots` folder:
 - Trivy scan results (before & after)
-- ECS running service
+- IAM Role Configuration
 - CloudWatch logs
+- Network Activity Monitoring
 - SNS alert emails
 
 ---
