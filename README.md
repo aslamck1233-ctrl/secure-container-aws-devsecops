@@ -52,7 +52,14 @@ Screenshots available in `/screenshots` folder:
 ---
 
 ## 🔄 CI/CD Pipeline
-(To be implemented)
+
+CI/CD automation was not implemented as part of this project.
+
+Future improvements include:
+- Automating Docker image builds.
+- Integrating Jenkins for CI/CD.
+- Automating vulnerability scanning.
+- Using Terraform for infrastructure provisioning.
 
 ---
 
